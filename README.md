@@ -1,6 +1,6 @@
 # 🏗️ ConstructPM: Real Estate Construction Operations & Material Analytics Dashboard
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://constructpm-rwemajaj9f5kwwtzwbqe7a.streamlit.app/)
 
 ConstructPM is an interactive, data-driven **Project Management & Operations Analytics Web Application** designed for real estate and civil engineering projects. It tracks Daily Progress Reports (DPR), monitors Bill of Quantities (BOQ) cost variance, evaluates material handling wastage, and automates contractor SLA penalty enforcement.
 
